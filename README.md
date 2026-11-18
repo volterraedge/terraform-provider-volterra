@@ -1,3 +1,6 @@
+> [!WARNING]
+> **The Volterra Terraform Provider is being deprecated, and official support will end on June 30, 2027.** We recommend migrating to the Next-Generation Terraform Provider to continue receiving new features, enhancements, and ongoing support. For migration guidance, refer to the documentation: [Terraform Provider F5XC](https://github.com/F5Networks/terraform-provider-f5xc).
+
 <a href="https://terraform.io">
     <img src=".github/tf.png" alt="Terraform logo" title="Terraform" align="left" height="50" />
 </a>

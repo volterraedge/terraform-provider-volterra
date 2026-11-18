@@ -1,5 +1,7 @@
 # Volterra Provider
 
+~> The Volterra Terraform Provider is being deprecated, and official support will end on June 30, 2027. We recommend migrating to the Next-Generation Terraform Provider to continue receiving new features, enhancements, and ongoing support. For migration guidance, refer to the documentation: [F5XC Terraform provider registry](https://registry.terraform.io/providers/F5Networks/f5xc/latest).
+
 Volterra terraform provider can be used to configure Volterra Objects amd these objects represent desired state of the system. The desired state of the system could be configuring a http/tcp loadbalancer, vk8s cluster, service mesh, enabling api security etc.
 
 
