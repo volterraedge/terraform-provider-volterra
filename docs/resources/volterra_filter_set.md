@@ -65,7 +65,7 @@ list of fields and their values selected by the user.
 
 ###### One of the arguments from this list "advanced_filter_expression_field, date_field, filter_expression_field, label_selector_field, string_field" must be set
 
-`advanced_filter_expression_field` - (Required) x-displayName: "Group & Query Selector Expression". See [Field Value Advanced Filter Expression Field ](#field-value-advanced-filter-expression-field) below for details.
+`advanced_filter_expression_field` - (Optional) x-displayName: "Group & Query Selector Expression". See [Field Value Advanced Filter Expression Field ](#field-value-advanced-filter-expression-field) below for details.
 
 `date_field` - (Optional) x-displayName: "Date/Time Range". See [Field Value Date Field ](#field-value-date-field) below for details.
 

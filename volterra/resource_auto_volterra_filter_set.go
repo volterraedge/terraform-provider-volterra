@@ -83,7 +83,7 @@ func resourceVolterraFilterSet() *schema.Resource {
 
 							Type:     schema.TypeList,
 							MaxItems: 1,
-							Required: true,
+							Optional: true,
 							Elem: &schema.Resource{
 								Schema: map[string]*schema.Schema{
 
